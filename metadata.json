@@ -1,0 +1,9 @@
+{
+  "name": "Healthguru",
+  "description": "Smart Diet Generator + Grocery Planner powered by Gemini with Voice, Vision, and Grounding capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
